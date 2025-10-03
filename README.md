@@ -21,7 +21,7 @@ Entre no diretório do projeto
 Instale as dependências
 
 ```bash
-  pip install -r etc
+  pip install -r requirements.txt
 ```
 ## Usado por
 
